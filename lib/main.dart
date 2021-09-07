@@ -12,8 +12,7 @@ class MyApp extends StatelessWidget {
           title: const Text('FridgeCheck'),
         ),
         body: const Center(
-          child: Text('Hier kommt eine Liste hin, '
-              'darunter ein Paar Buttons')
+          child: Text('Hier kommt eine Liste hin, darunter ein Paar Buttons.')
           ,
         ),
       ),
