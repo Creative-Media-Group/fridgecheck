@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:sqlite3/sqlite3.dart';
+import 'package:flutter_barcode_scanner/flutter_barcode_scanner.dart';
+
 void main() => runApp(MyApp());
 
 class MyApp extends StatelessWidget {
@@ -13,7 +15,7 @@ class MyApp extends StatelessWidget {
           title: const Text('FridgeCheck'),
         ),
         body: const Center(
-          child: Text('Hier kommt eine Liste hin, darunter ein Paar Buttons.')
+          children: Text('Hier kommt eine Liste hin, darunter ein Paar Buttons.')
           ,
         ),
       ),
