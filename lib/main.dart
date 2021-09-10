@@ -14,9 +14,9 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(
           title: const Text('FridgeCheck'),
         ),
-        body: const Center(
-          children: Text('Hier kommt eine Liste hin, darunter ein Paar Buttons.')
-          ,
+        body: const Padding(
+          padding: const EdgeInsets.all(100),
+          child: Text('Hier kommt eine Liste hin, darunter ein Paar Buttons.'),
         ),
       ),
     );
