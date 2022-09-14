@@ -36,10 +36,10 @@ class S {
   }
 
   /// `Here goes a list, including a couple of buttons.`
-  String get text1 {
+  String get text {
     return Intl.message(
       'Here goes a list, including a couple of buttons.',
-      name: 'text1',
+      name: 'text',
       desc: 'The conventional newborn programmer greeting',
       args: [],
     );

@@ -21,6 +21,6 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static _notInlinedMessages(_) => <String, Function> {
-    "text1" : MessageLookupByLibrary.simpleMessage("Here goes a list, including a couple of buttons.")
+    "text" : MessageLookupByLibrary.simpleMessage("Here goes a list, including a couple of buttons.")
   };
 }

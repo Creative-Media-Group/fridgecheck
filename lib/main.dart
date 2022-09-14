@@ -22,7 +22,7 @@ class MyApp extends StatelessWidget {
         ),
         body: const Padding(
           padding: EdgeInsets.all(100),
-          child: Text(AppLocalizations.of(context)!.text1),
+          child: Text(AppLocalizations.of(context)!.text),
         ),
       ),
     );
