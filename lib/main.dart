@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
       ],
       supportedLocales: const [
         Locale('en', ''), // English, no country code
-        Locale('es', ''), // Spanish, no country code
+        Locale('de', ''), // Spanish, no country code
       ],
       home: Scaffold(
         appBar: AppBar(
