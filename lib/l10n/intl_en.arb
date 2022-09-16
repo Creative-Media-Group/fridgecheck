@@ -1,6 +1,6 @@
 {
-  "text": "Here goes a list, including a couple of buttons.",
-  "@text": {
+  "textOne": "Here goes a list, including a couple of buttons.",
+  "@textOne": {
     "description": "The conventional newborn programmer greeting"
   }
 }
