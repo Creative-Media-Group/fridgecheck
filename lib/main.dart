@@ -21,14 +21,18 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
           useMaterial3: true),
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
-      supportedLocales: AppLocalizations.supportedLocales,
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+      ],
+      supportedLocales: const [Locale("de"), Locale("en")],
       home: Scaffold(
         appBar: AppBar(
           title: const Text('FridgeCheck'),
         ),
-        body: Center(
-          child: Text(AppLocalizations.of(context)!.textOne),
+        body: const Center(
+          child: Text("Hallo Welt"), //AppLocalizations.of(context)!.textOne
         ),
       ),
     );
