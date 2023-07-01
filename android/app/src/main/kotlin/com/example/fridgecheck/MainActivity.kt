@@ -1,4 +1,4 @@
-package de.cmg.fridgecheck
+package com.example.fridgecheck
 
 import io.flutter.embedding.android.FlutterActivity
 
