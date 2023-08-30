@@ -31,7 +31,7 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(
           title: const Text('FridgeCheck'),
-          backgroundColor: const Color.fromARGB(255, 135, 137, 255),
+          backgroundColor: const Color.fromARGB(255, 180, 92, 92),
         ),
         body: const Center(
           child: Text("Hallo Welt"), //AppLocalizations.of(context)!.textOne
