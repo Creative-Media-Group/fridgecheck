@@ -1,5 +1,7 @@
 // ignore_for_file: unused_import
 
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_gen/gen_l10n/app_localizations.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -32,7 +34,7 @@ class MyApp extends StatelessWidget {
           title: const Text('FridgeCheck'),
           backgroundColor: const Color.fromARGB(255, 180, 92, 92),
         ),
-        body:  const Center(
+        body: const Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
@@ -40,7 +42,7 @@ class MyApp extends StatelessWidget {
                 Expanded(child:
                   Text("Hallo Welt"),
                 ),
-                Expanded(child: Image(image: AssetImage("assets/images/Juan_Martín_Díez.jpg"),fit: BoxFit.fill),
+                Expanded(child: FloatingActionButton(onPressed: mytest, child: Text("Hallo")),
                 ),
                 //Icon(Icons.food_bank),
 
@@ -53,3 +55,4 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+mytest(){}
