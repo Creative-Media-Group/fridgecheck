@@ -40,9 +40,7 @@ class MyApp extends StatelessWidget {
                 Expanded(child:
                   Text("Hallo Welt"),
                 ),
-                Expanded(
-                child:
-                  Image(image: "Juan_Martín_Díez.jpg"),
+                Expanded(child: Image(image: assets/images/Juan_Martín_Díez.jpg),
                 ),
                 //Icon(Icons.food_bank),
 
