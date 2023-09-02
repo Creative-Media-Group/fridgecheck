@@ -32,13 +32,18 @@ class MyApp extends StatelessWidget {
           title: const Text('FridgeCheck'),
           backgroundColor: const Color.fromARGB(255, 180, 92, 92),
         ),
-        body: const Center(
+        body:  const Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
               Row(children: <Widget>[
                 Expanded(child:
-                  Text("Hallo Welt"),),
+                  Text("Hallo Welt"),
+                ),
+                Expanded(
+                child:
+                  Image(image: "Juan_Martín_Díez.jpg"),
+                ),
                 //Icon(Icons.food_bank),
 
               ],
