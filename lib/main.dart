@@ -37,7 +37,8 @@ class MyApp extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
               Row(children: <Widget>[
-                Expanded(child: Text("Hallo Welt"),),
+                Expanded(child:
+                  Text("Hallo Welt"),),
                 //Icon(Icons.food_bank),
 
               ],
