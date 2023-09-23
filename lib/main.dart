@@ -18,42 +18,43 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-        title: 'FridgeCheck',
-        theme: ThemeData(
-            colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
-            useMaterial3: true),
-        localizationsDelegates: const [
-          GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          GlobalMaterialLocalizations.delegate,
-          GlobalCupertinoLocalizations.delegate,
-        ],
-        supportedLocales: const [Locale("de"), Locale("en")],
-        home: Scaffold(
-          appBar: AppBar(
-            title: const Text('FridgeCheck'),
-            backgroundColor: const Color.fromARGB(255, 180, 92, 92),
+      title: 'FridgeCheck',
+      theme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
+          useMaterial3: true),
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      supportedLocales: const [Locale("de"), Locale("en")],
+      home: Scaffold(
+        appBar: AppBar(
+          title: const Text('FridgeCheck'),
+          backgroundColor: const Color.fromARGB(255, 180, 92, 92),
+        ),
+        body: const Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: <Widget>[
+              Row(
+                children: <Widget>[
+                  Expanded(
+                    child: Text("Hallo Welt"),
+                  ),
+                  Expanded(
+                    child: FloatingActionButton(
+                        onPressed: mytest, child: Text("Hallo")),
+                  ),
+                  //Icon(Icons.food_bank),
+                ],
+              ),
+            ],
           ),
-          body: const Center(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: <Widget>[
-                Row(
-                  children: <Widget>[
-                    Expanded(
-                      child: Text("Hallo Welt"),
-                    ),
-                    Expanded(
-                      child: FloatingActionButton(
-                          onPressed: mytest, child: Text("Hallo")),
-                    ),
-                    //Icon(Icons.food_bank),
-                  ],
-                ),
-              ],
-            ),
-          ),
-        ));
+        ),
+      ),
+    );
   }
 }
 
