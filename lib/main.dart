@@ -47,7 +47,7 @@ class MyApp extends StatelessWidget {
                     child: FloatingActionButton(
                         onPressed: mytest, child: Text("Hallo")),
                   ),
-                  //Icon(Icons.food_bank),
+                  Icon(Icons.food_bank),
                 ],
               ),
             ],
