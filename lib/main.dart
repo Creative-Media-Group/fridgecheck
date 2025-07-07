@@ -58,4 +58,4 @@ class MyApp extends StatelessWidget {
   }
 }
 
-mytest() {}
+void mytest() {}
