@@ -14,9 +14,9 @@ dependencies:
   flutter_localizations: # Add this line
     sdk: flutter # Add this line
   intl: ^0.20.2
-  openfoodfacts: ^3.24.0
+  openfoodfacts: ^3.30.2
   flutter_barcode_scanner: ^2.0.0
-  sqlite3: ^2.8.0
+  sqlite3: ^3.1.6
   cupertino_icons: ^1.0.8
 
 dev_dependencies:
