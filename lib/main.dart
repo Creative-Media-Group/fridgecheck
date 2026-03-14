@@ -7,7 +7,7 @@ import 'l10n/app_localizations.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 //import 'package:sqlite3/sqlite3.dart';
-import 'package:flutter_barcode_scanner/flutter_barcode_scanner.dart';
+import 'package:zxing2/qrcode.dart';
 
 void main() {
   runApp(const MyApp());
