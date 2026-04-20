@@ -21,7 +21,8 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'de';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
-  static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+  static Map<String, Function> _notInlinedMessages(dynamic _) =>
+      <String, Function>{
         "textOne": MessageLookupByLibrary.simpleMessage(
             "Hier kommt eine Liste hin, darunter ein Paar Buttons.")
       };
