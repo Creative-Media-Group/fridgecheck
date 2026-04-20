@@ -17,8 +17,8 @@ dependencies:
   intl: ^0.20.2
   openfoodfacts: ^3.30.2
   zxing2: ^0.2.4
-  sqlite3: ^3.2.0
-  cupertino_icons: ^1.0.8
+  sqlite3: ^3.3.1
+  cupertino_icons: ^1.0.9
 
 dev_dependencies:
   flutter_lints: ^6.0.0
