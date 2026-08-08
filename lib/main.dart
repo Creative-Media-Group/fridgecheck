@@ -20,8 +20,9 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'FridgeCheck',
       theme: ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
-          useMaterial3: true),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
+        useMaterial3: true,
+      ),
       darkTheme: ThemeData.dark(),
       themeMode: ThemeMode.system,
       localizationsDelegates: const [
@@ -42,12 +43,12 @@ class MyApp extends StatelessWidget {
             children: <Widget>[
               Row(
                 children: <Widget>[
-                  Expanded(
-                    child: Text("Hallo Welt"),
-                  ),
+                  Expanded(child: Text("Hallo Welt")),
                   Expanded(
                     child: FloatingActionButton(
-                        onPressed: mytest, child: Text("Hallo")),
+                      onPressed: mytest,
+                      child: Text("Hallo"),
+                    ),
                   ),
                   Icon(Icons.food_bank),
                 ],
