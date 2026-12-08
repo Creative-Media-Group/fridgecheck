@@ -30,20 +30,20 @@ class MyApp extends StatelessWidget {
           title: const Text('FridgeCheck'),
           backgroundColor: const Color.fromARGB(255, 180, 92, 92),
         ),
-        body: const Center(
+        body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
               Row(
                 children: <Widget>[
-                  Expanded(child: Text("Hallo Welt")),
+                  const Expanded(child: Text("Hallo Welt")),
                   Expanded(
                     child: FloatingActionButton(
                       onPressed: mytest,
-                      child: Text("Hallo"),
+                      child: Text(AppLocalizations.of(context)!.helloWorld),
                     ),
                   ),
-                  Icon(Icons.food_bank),
+                  const Icon(Icons.food_bank),
                 ],
               ),
             ],
