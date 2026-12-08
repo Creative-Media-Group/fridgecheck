@@ -98,8 +98,8 @@ abstract class AppLocalizations {
   /// The conventional newborn programmer greeting
   ///
   /// In en, this message translates to:
-  /// **'Here goes a list, including a couple of buttons.'**
-  String get textOne;
+  /// **'Hello World!'**
+  String get helloWorld;
 }
 
 class _AppLocalizationsDelegate

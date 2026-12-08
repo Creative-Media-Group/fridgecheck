@@ -1,11 +1,11 @@
 import 'dart:io';
-import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 import 'l10n/app_localizations.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 //import 'package:sqlite3/sqlite3.dart';
 import 'package:zxing2/qrcode.dart';
+import 'l10n/app_localizations.dart';
 
 void main() {
   runApp(const MyApp());
@@ -23,13 +23,13 @@ class MyApp extends StatelessWidget {
       ),
       darkTheme: ThemeData.dark(),
       themeMode: ThemeMode.system,
-      localizationsDelegates: const [
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
+
+      localizationsDelegates: [
+        AppLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegate,
       ],
-      supportedLocales: const [Locale("de"), Locale("en")],
+
+      supportedLocales: [Locale("de"), Locale("en")],
       home: Scaffold(
         appBar: AppBar(
           title: const Text('FridgeCheck'),

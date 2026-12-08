@@ -9,5 +9,5 @@ class AppLocalizationsDe extends AppLocalizations {
   AppLocalizationsDe([String locale = 'de']) : super(locale);
 
   @override
-  String get textOne => 'Hier kommt eine Liste hin, darunter ein Paar Buttons.';
+  String get helloWorld => 'Hello World!';
 }
